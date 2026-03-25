@@ -1,0 +1,17 @@
+.hero {
+  height: 70vh;
+  background-image: url('img/background.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 128, 0.5); /* overlay azul escuro */
+}
+.hero .container {
+  position: relative;
+  z-index: 1;
+}

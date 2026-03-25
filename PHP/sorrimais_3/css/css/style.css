@@ -1,0 +1,16 @@
+body, html {
+    height: 100%;
+    margin: 0;
+}
+
+.hero {
+    background-image: url('../img/background.jpg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.navbar {
+    backdrop-filter: blur(5px);
+}
+
